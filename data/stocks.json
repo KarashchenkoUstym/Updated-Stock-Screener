@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T21:43:25+00:00",
+ "generated_at": "2026-12-04T11:11:48+00:00",
  "source": "Yahoo Finance v8 chart API",
  "count": 104,
  "stocks": [
@@ -15,7 +15,7 @@
    "low_52w": 243.42,
    "pct_off_high": -3.87,
    "volatility": 24.95,
-   "avg_volume": 47427518,
+   "avg_volume": 47448270,
    "sma50": 344.5,
    "sma200": 306.6
   },
@@ -31,7 +31,7 @@
    "low_52w": 190.75,
    "pct_off_high": -5.74,
    "volatility": 25.29,
-   "avg_volume": 5569340,
+   "avg_volume": 5571563,
    "sma50": 283.26,
    "sma200": 245.01
   },
@@ -47,7 +47,7 @@
    "low_52w": 81.97,
    "pct_off_high": -21.24,
    "volatility": 28.58,
-   "avg_volume": 7936545,
+   "avg_volume": 7938413,
    "sma50": 104.32,
    "sma200": 101.18
   },
@@ -63,7 +63,7 @@
    "low_52w": 118.15,
    "pct_off_high": -14.22,
    "volatility": 50.87,
-   "avg_volume": 5172780,
+   "avg_volume": 5179533,
    "sma50": 229.41,
    "sma200": 190.12
   },
@@ -79,7 +79,7 @@
    "low_52w": 190.12,
    "pct_off_high": -39.95,
    "volatility": 42.15,
-   "avg_volume": 3976873,
+   "avg_volume": 3977156,
    "sma50": 239.94,
    "sma200": 244.9
   },
@@ -95,7 +95,7 @@
    "low_52w": 112.54,
    "pct_off_high": -7.31,
    "volatility": 18.44,
-   "avg_volume": 3814244,
+   "avg_volume": 3814293,
    "sma50": 125.96,
    "sma200": 128.9
   },
@@ -111,7 +111,7 @@
    "low_52w": 246.92,
    "pct_off_high": -53.48,
    "volatility": 66.82,
-   "avg_volume": 8636865,
+   "avg_volume": 8648700,
    "sma50": 408.09,
    "sma200": 446.76
   },
@@ -127,7 +127,7 @@
    "low_52w": 188.22,
    "pct_off_high": -25.53,
    "volatility": 76.07,
-   "avg_volume": 39119285,
+   "avg_volume": 39126880,
    "sma50": 534.46,
    "sma200": 439.13
   },
@@ -143,7 +143,7 @@
    "low_52w": 312.39,
    "pct_off_high": -1.74,
    "volatility": 29.5,
-   "avg_volume": 2835204,
+   "avg_volume": 2835620,
    "sma50": 443.47,
    "sma200": 387.3
   },
@@ -159,7 +159,7 @@
    "low_52w": 160.06,
    "pct_off_high": -10.23,
    "volatility": 28.81,
-   "avg_volume": 2944218,
+   "avg_volume": 2944240,
    "sma50": 180.89,
    "sma200": 178.2
   },
@@ -175,7 +175,7 @@
    "low_52w": 196.0,
    "pct_off_high": -9.9,
    "volatility": 34.74,
-   "avg_volume": 50152868,
+   "avg_volume": 50165940,
    "sma50": 255.7,
    "sma200": 247.22
   },
@@ -191,7 +191,7 @@
    "low_52w": 278.0,
    "pct_off_high": -30.49,
    "volatility": 49.54,
-   "avg_volume": 29035758,
+   "avg_volume": 29070233,
    "sma50": 338.07,
    "sma200": 367.3
   },
@@ -207,7 +207,7 @@
    "low_52w": 290.97,
    "pct_off_high": -19.21,
    "volatility": 25.72,
-   "avg_volume": 2833748,
+   "avg_volume": 2836793,
    "sma50": 314.37,
    "sma200": 321.78
   },
@@ -223,7 +223,7 @@
    "low_52w": 155.56,
    "pct_off_high": -31.76,
    "volatility": 34.01,
-   "avg_volume": 9259772,
+   "avg_volume": 9263360,
    "sma50": 178.75,
    "sma200": 208.59
   },
@@ -239,7 +239,7 @@
    "low_52w": 46.12,
    "pct_off_high": -27.2,
    "volatility": 22.62,
-   "avg_volume": 35441437,
+   "avg_volume": 35455363,
    "sma50": 51.19,
    "sma200": 54.49
   },
@@ -255,7 +255,7 @@
    "low_52w": 143.55,
    "pct_off_high": -33.01,
    "volatility": 38.88,
-   "avg_volume": 7263409,
+   "avg_volume": 7264923,
    "sma50": 156.84,
    "sma200": 172.84
   },
@@ -271,7 +271,7 @@
    "low_52w": 917.39,
    "pct_off_high": -6.74,
    "volatility": 28.53,
-   "avg_volume": 658527,
+   "avg_volume": 659163,
    "sma50": 1135.47,
    "sma200": 1072.16
   },
@@ -287,7 +287,7 @@
    "low_52w": 464.01,
    "pct_off_high": -3.76,
    "volatility": 15.13,
-   "avg_volume": 5041336,
+   "avg_volume": 5045313,
    "sma50": 547.36,
    "sma200": 505.58
   },
@@ -303,7 +303,7 @@
    "low_52w": 102.01,
    "pct_off_high": -20.51,
    "volatility": 30.12,
-   "avg_volume": 10196906,
+   "avg_volume": 10228336,
    "sma50": 122.97,
    "sma200": 126.91
   },
@@ -319,7 +319,7 @@
    "low_52w": 508.11,
    "pct_off_high": -44.47,
    "volatility": 42.9,
-   "avg_volume": 3871233,
+   "avg_volume": 3887573,
    "sma50": 677.08,
    "sma200": 796.58
   },
@@ -335,7 +335,7 @@
    "low_52w": 75.96,
    "pct_off_high": -3.29,
    "volatility": 23.55,
-   "avg_volume": 5372214,
+   "avg_volume": 5373033,
    "sma50": 93.93,
    "sma200": 90.6
   },
@@ -351,7 +351,7 @@
    "low_52w": 20.48,
    "pct_off_high": -24.19,
    "volatility": 32.96,
-   "avg_volume": 29357052,
+   "avg_volume": 29357473,
    "sma50": 23.25,
    "sma200": 25.49
   },
@@ -367,7 +367,7 @@
    "low_52w": 90.75,
    "pct_off_high": -10.87,
    "volatility": 31.56,
-   "avg_volume": 7037566,
+   "avg_volume": 7039973,
    "sma50": 138.17,
    "sma200": 125.23
   },
@@ -383,7 +383,7 @@
    "low_52w": 844.06,
    "pct_off_high": -2.53,
    "volatility": 20.07,
-   "avg_volume": 2592144,
+   "avg_volume": 2593750,
    "sma50": 1016.95,
    "sma200": 982.71
   },
@@ -399,7 +399,7 @@
    "low_52w": 146.32,
    "pct_off_high": -32.04,
    "volatility": 48.65,
-   "avg_volume": 8119546,
+   "avg_volume": 8130626,
    "sma50": 221.36,
    "sma200": 197.89
   },
@@ -415,7 +415,7 @@
    "low_52w": 72.8,
    "pct_off_high": -16.35,
    "volatility": 38.87,
-   "avg_volume": 22302105,
+   "avg_volume": 22367596,
    "sma50": 104.66,
    "sma200": 103.39
   },
@@ -431,7 +431,7 @@
    "low_52w": 69.51,
    "pct_off_high": -22.92,
    "volatility": 34.46,
-   "avg_volume": 11859676,
+   "avg_volume": 11931090,
    "sma50": 87.14,
    "sma200": 89.55
   },
@@ -447,7 +447,7 @@
    "low_52w": 146.49,
    "pct_off_high": -10.21,
    "volatility": 25.02,
-   "avg_volume": 8300861,
+   "avg_volume": 8306833,
    "sma50": 215.74,
    "sma200": 197.77
   },
@@ -463,7 +463,7 @@
    "low_52w": 455.91,
    "pct_off_high": -7.69,
    "volatility": 33.68,
-   "avg_volume": 1301553,
+   "avg_volume": 1301556,
    "sma50": 657.2,
    "sma200": 616.88
   },
@@ -479,7 +479,7 @@
    "low_52w": 92.19,
    "pct_off_high": -1.28,
    "volatility": 26.61,
-   "avg_volume": 10682804,
+   "avg_volume": 10699450,
    "sma50": 114.09,
    "sma200": 104.88
   },
@@ -495,7 +495,7 @@
    "low_52w": 112.4,
    "pct_off_high": -2.33,
    "volatility": 16.62,
-   "avg_volume": 4785374,
+   "avg_volume": 4788603,
    "sma50": 123.83,
    "sma200": 125.28
   },
@@ -511,7 +511,7 @@
    "low_52w": 101.59,
    "pct_off_high": -9.75,
    "volatility": 30.46,
-   "avg_volume": 3575313,
+   "avg_volume": 3580036,
    "sma50": 151.28,
    "sma200": 141.54
   },
@@ -527,7 +527,7 @@
    "low_52w": 11.05,
    "pct_off_high": -36.33,
    "volatility": 37.05,
-   "avg_volume": 48827357,
+   "avg_volume": 48834980,
    "sma50": 12.07,
    "sma200": 13.14
   },
@@ -543,7 +543,7 @@
    "low_52w": 43.66,
    "pct_off_high": -32.93,
    "volatility": 50.63,
-   "avg_volume": 15301042,
+   "avg_volume": 15301906,
    "sma50": 63.04,
    "sma200": 64.48
   },
@@ -559,7 +559,7 @@
    "low_52w": 268.91,
    "pct_off_high": -12.68,
    "volatility": 34.82,
-   "avg_volume": 4731380,
+   "avg_volume": 4748683,
    "sma50": 316.11,
    "sma200": 324.6
   },
@@ -575,7 +575,7 @@
    "low_52w": 116.88,
    "pct_off_high": -4.39,
    "volatility": 27.49,
-   "avg_volume": 6618531,
+   "avg_volume": 6623570,
    "sma50": 161.3,
    "sma200": 143.18
   },
@@ -591,7 +591,7 @@
    "low_52w": 31.18,
    "pct_off_high": -32.79,
    "volatility": 31.51,
-   "avg_volume": 8603372,
+   "avg_volume": 8604860,
    "sma50": 33.83,
    "sma200": 36.2
   },
@@ -607,7 +607,7 @@
    "low_52w": 70.43,
    "pct_off_high": -12.93,
    "volatility": 34.86,
-   "avg_volume": 7014561,
+   "avg_volume": 7015483,
    "sma50": 82.97,
    "sma200": 80.92
   },
@@ -623,7 +623,7 @@
    "low_52w": 262.73,
    "pct_off_high": -28.61,
    "volatility": 34.51,
-   "avg_volume": 42292597,
+   "avg_volume": 42301680,
    "sma50": 312.49,
    "sma200": 335.93
   },
@@ -639,7 +639,7 @@
    "low_52w": 772.74,
    "pct_off_high": -26.99,
    "volatility": 33.78,
-   "avg_volume": 2342600,
+   "avg_volume": 2346800,
    "sma50": 883.85,
    "sma200": 949.99
   },
@@ -655,7 +655,7 @@
    "low_52w": 277.15,
    "pct_off_high": -10.75,
    "volatility": 27.08,
-   "avg_volume": 4967462,
+   "avg_volume": 4979856,
    "sma50": 323.45,
    "sma200": 330.43
   },
@@ -671,7 +671,7 @@
    "low_52w": 196.98,
    "pct_off_high": -8.82,
    "volatility": 27.64,
-   "avg_volume": 2906100,
+   "avg_volume": 2916993,
    "sma50": 218.5,
    "sma200": 228.88
   },
@@ -687,7 +687,7 @@
    "low_52w": 199.19,
    "pct_off_high": -17.38,
    "volatility": 49.46,
-   "avg_volume": 4958580,
+   "avg_volume": 4965523,
    "sma50": 238.97,
    "sma200": 243.87
   },
@@ -703,7 +703,7 @@
    "low_52w": 34.95,
    "pct_off_high": -55.7,
    "volatility": 86.26,
-   "avg_volume": 140226241,
+   "avg_volume": 140258393,
    "sma50": 82.04,
    "sma200": 88.01
   },
@@ -719,7 +719,7 @@
    "low_52w": 328.57,
    "pct_off_high": -30.62,
    "volatility": 36.13,
-   "avg_volume": 2438855,
+   "avg_volume": 2438950,
    "sma50": 429.04,
    "sma200": 425.0
   },
@@ -735,7 +735,7 @@
    "low_52w": 199.91,
    "pct_off_high": -8.91,
    "volatility": 21.64,
-   "avg_volume": 8009213,
+   "avg_volume": 8010646,
    "sma50": 267.74,
    "sma200": 251.98
   },
@@ -751,7 +751,7 @@
    "low_52w": 279.1,
    "pct_off_high": -12.44,
    "volatility": 22.96,
-   "avg_volume": 6822620,
+   "avg_volume": 6836723,
    "sma50": 333.07,
    "sma200": 325.55
   },
@@ -767,7 +767,7 @@
    "low_52w": 21.04,
    "pct_off_high": -9.4,
    "volatility": 28.79,
-   "avg_volume": 15117248,
+   "avg_volume": 15131913,
    "sma50": 24.13,
    "sma200": 24.02
   },
@@ -783,7 +783,7 @@
    "low_52w": 67.27,
    "pct_off_high": -5.68,
    "volatility": 19.17,
-   "avg_volume": 19964892,
+   "avg_volume": 19972940,
    "sma50": 93.04,
    "sma200": 84.58
   },
@@ -799,7 +799,7 @@
    "low_52w": 387.78,
    "pct_off_high": -3.66,
    "volatility": 19.17,
-   "avg_volume": 2225163,
+   "avg_volume": 2233146,
    "sma50": 504.59,
    "sma200": 500.14
   },
@@ -815,7 +815,7 @@
    "low_52w": 850.51,
    "pct_off_high": -5.71,
    "volatility": 35.22,
-   "avg_volume": 3133715,
+   "avg_volume": 3137513,
    "sma50": 1305.44,
    "sma200": 1132.16
   },
@@ -831,7 +831,7 @@
    "low_52w": 445.43,
    "pct_off_high": -10.65,
    "volatility": 31.33,
-   "avg_volume": 1506403,
+   "avg_volume": 1510216,
    "sma50": 569.45,
    "sma200": 566.35
   },
@@ -847,7 +847,7 @@
    "low_52w": 178.45,
    "pct_off_high": -18.76,
    "volatility": 29.33,
-   "avg_volume": 3422596,
+   "avg_volume": 3422610,
    "sma50": 208.59,
    "sma200": 220.37
   },
@@ -863,7 +863,7 @@
    "low_52w": 464.52,
    "pct_off_high": -2.22,
    "volatility": 23.53,
-   "avg_volume": 3210602,
+   "avg_volume": 3210856,
    "sma50": 621.95,
    "sma200": 549.4
   },
@@ -879,7 +879,7 @@
    "low_52w": 282.03,
    "pct_off_high": -2.13,
    "volatility": 26.57,
-   "avg_volume": 1604548,
+   "avg_volume": 1604550,
    "sma50": 396.3,
    "sma200": 366.41
   },
@@ -895,7 +895,7 @@
    "low_52w": 229.2,
    "pct_off_high": -17.78,
    "volatility": 20.81,
-   "avg_volume": 5220235,
+   "avg_volume": 5251280,
    "sma50": 257.06,
    "sma200": 278.37
   },
@@ -911,7 +911,7 @@
    "low_52w": 51.2,
    "pct_off_high": -3.57,
    "volatility": 23.95,
-   "avg_volume": 8429339,
+   "avg_volume": 8432890,
    "sma50": 63.87,
    "sma200": 61.25
   },
@@ -927,7 +927,7 @@
    "low_52w": 520.26,
    "pct_off_high": -19.53,
    "volatility": 42.63,
-   "avg_volume": 20205779,
+   "avg_volume": 20223046,
    "sma50": 664.7,
    "sma200": 627.25
   },
@@ -943,7 +943,7 @@
    "low_52w": 139.34,
    "pct_off_high": -3.01,
    "volatility": 27.66,
-   "avg_volume": 3670316,
+   "avg_volume": 3678210,
    "sma50": 175.93,
    "sma200": 163.64
   },
@@ -959,7 +959,7 @@
    "low_52w": 96.06,
    "pct_off_high": -9.03,
    "volatility": 29.76,
-   "avg_volume": 10681187,
+   "avg_volume": 10695450,
    "sma50": 144.3,
    "sma200": 130.06
   },
@@ -975,7 +975,7 @@
    "low_52w": 152.8,
    "pct_off_high": -25.2,
    "volatility": 30.09,
-   "avg_volume": 6538379,
+   "avg_volume": 6541536,
    "sma50": 184.0,
    "sma200": 194.3
   },
@@ -991,7 +991,7 @@
    "low_52w": 349.2,
    "pct_off_high": -16.46,
    "volatility": 34.06,
-   "avg_volume": 28177870,
+   "avg_volume": 28190770,
    "sma50": 517.7,
    "sma200": 446.86
   },
@@ -1007,7 +1007,7 @@
    "low_52w": 221.69,
    "pct_off_high": -39.35,
    "volatility": 88.1,
-   "avg_volume": 34794088,
+   "avg_volume": 34814120,
    "sma50": 862.36,
    "sma200": 783.94
   },
@@ -1023,7 +1023,7 @@
    "low_52w": 74.41,
    "pct_off_high": -11.45,
    "volatility": 21.22,
-   "avg_volume": 12291658,
+   "avg_volume": 12295873,
    "sma50": 81.83,
    "sma200": 87.04
   },
@@ -1039,7 +1039,7 @@
    "low_52w": 88.65,
    "pct_off_high": -18.07,
    "volatility": 49.5,
-   "avg_volume": 7597473,
+   "avg_volume": 7622583,
    "sma50": 112.69,
    "sma200": 111.24
   },
@@ -1055,7 +1055,7 @@
    "low_52w": 56.56,
    "pct_off_high": -45.13,
    "volatility": 35.56,
-   "avg_volume": 40608044,
+   "avg_volume": 40612806,
    "sma50": 65.03,
    "sma200": 79.17
   },
@@ -1071,7 +1071,7 @@
    "low_52w": 31.97,
    "pct_off_high": -47.83,
    "volatility": 37.84,
-   "avg_volume": 24415742,
+   "avg_volume": 24489673,
    "sma50": 36.64,
    "sma200": 43.02
   },
@@ -1087,7 +1087,7 @@
    "low_52w": 124.5,
    "pct_off_high": -38.13,
    "volatility": 52.34,
-   "avg_volume": 288748907,
+   "avg_volume": 288867596,
    "sma50": 196.43,
    "sma200": 202.02
   },
@@ -1103,7 +1103,7 @@
    "low_52w": 53.15,
    "pct_off_high": -12.28,
    "volatility": 17.15,
-   "avg_volume": 6765086,
+   "avg_volume": 6808220,
    "sma50": 57.03,
    "sma200": 61.24
   },
@@ -1119,7 +1119,7 @@
    "low_52w": 99.34,
    "pct_off_high": -56.97,
    "volatility": 61.45,
-   "avg_volume": 37575741,
+   "avg_volume": 37598593,
    "sma50": 126.14,
    "sma200": 151.23
   },
@@ -1131,11 +1131,11 @@
    "change_1m": 32.72,
    "change_3m": 38.6,
    "change_1y": 136.05,
-   "high_52w": 474.25,
+   "high_52w": 474.28,
    "low_52w": 139.57,
-   "pct_off_high": -2.6,
+   "pct_off_high": -2.61,
    "volatility": 55.11,
-   "avg_volume": 8087768,
+   "avg_volume": 8107350,
    "sma50": 369.31,
    "sma200": 290.36
   },
@@ -1151,7 +1151,7 @@
    "low_52w": 123.47,
    "pct_off_high": -18.64,
    "volatility": 22.17,
-   "avg_volume": 9183624,
+   "avg_volume": 9186003,
    "sma50": 135.62,
    "sma200": 144.29
   },
@@ -1167,7 +1167,7 @@
    "low_52w": 23.62,
    "pct_off_high": -9.92,
    "volatility": 21.44,
-   "avg_volume": 34310627,
+   "avg_volume": 34312026,
    "sma50": 28.92,
    "sma200": 27.06
   },
@@ -1183,7 +1183,7 @@
    "low_52w": 137.62,
    "pct_off_high": -0.13,
    "volatility": 20.93,
-   "avg_volume": 9899449,
+   "avg_volume": 9950093,
    "sma50": 160.99,
    "sma200": 150.81
   },
@@ -1199,7 +1199,7 @@
    "low_52w": 122.18,
    "pct_off_high": -16.57,
    "volatility": 21.1,
-   "avg_volume": 3660616,
+   "avg_volume": 3665300,
    "sma50": 128.24,
    "sma200": 137.18
   },
@@ -1215,7 +1215,7 @@
    "low_52w": 146.35,
    "pct_off_high": -12.27,
    "volatility": 28.51,
-   "avg_volume": 5609287,
+   "avg_volume": 5614893,
    "sma50": 195.63,
    "sma200": 183.5
   },
@@ -1231,7 +1231,7 @@
    "low_52w": 127.16,
    "pct_off_high": -16.09,
    "volatility": 33.45,
-   "avg_volume": 3393035,
+   "avg_volume": 3393886,
    "sma50": 264.81,
    "sma200": 210.76
   },
@@ -1247,7 +1247,7 @@
    "low_52w": 121.99,
    "pct_off_high": -34.97,
    "volatility": 57.09,
-   "avg_volume": 14215963,
+   "avg_volume": 14217340,
    "sma50": 174.24,
    "sma200": 171.72
   },
@@ -1263,7 +1263,7 @@
    "low_52w": 168.65,
    "pct_off_high": -9.43,
    "volatility": 25.7,
-   "avg_volume": 4917428,
+   "avg_volume": 4917510,
    "sma50": 193.23,
    "sma200": 195.16
   },
@@ -1279,7 +1279,7 @@
    "low_52w": 81.97,
    "pct_off_high": -2.43,
    "volatility": 27.49,
-   "avg_volume": 8207976,
+   "avg_volume": 8208160,
    "sma50": 101.87,
    "sma200": 101.23
   },
@@ -1295,7 +1295,7 @@
    "low_52w": 83.96,
    "pct_off_high": -20.96,
    "volatility": 25.83,
-   "avg_volume": 9158866,
+   "avg_volume": 9169250,
    "sma50": 93.41,
    "sma200": 96.51
   },
@@ -1311,7 +1311,7 @@
    "low_52w": 94.0,
    "pct_off_high": -22.09,
    "volatility": 60.16,
-   "avg_volume": 8120760,
+   "avg_volume": 8121890,
    "sma50": 153.75,
    "sma200": 131.4
   },
@@ -1327,7 +1327,7 @@
    "low_52w": 289.86,
    "pct_off_high": -4.57,
    "volatility": 29.63,
-   "avg_volume": 2156799,
+   "avg_volume": 2160123,
    "sma50": 338.92,
    "sma200": 332.02
   },
@@ -1343,7 +1343,7 @@
    "low_52w": 37.41,
    "pct_off_high": -18.71,
    "volatility": 36.84,
-   "avg_volume": 11426607,
+   "avg_volume": 11428013,
    "sma50": 50.03,
    "sma200": 51.48
   },
@@ -1359,7 +1359,7 @@
    "low_52w": 118.3,
    "pct_off_high": -26.25,
    "volatility": 66.77,
-   "avg_volume": 5221224,
+   "avg_volume": 5222850,
    "sma50": 310.55,
    "sma200": 249.8
   },
@@ -1375,7 +1375,7 @@
    "low_52w": 81.69,
    "pct_off_high": -3.44,
    "volatility": 17.88,
-   "avg_volume": 7723596,
+   "avg_volume": 7726966,
    "sma50": 90.7,
    "sma200": 92.91
   },
@@ -1391,7 +1391,7 @@
    "low_52w": 177.88,
    "pct_off_high": -3.34,
    "volatility": 19.3,
-   "avg_volume": 1367009,
+   "avg_volume": 1370273,
    "sma50": 216.63,
    "sma200": 210.41
   },
@@ -1407,7 +1407,7 @@
    "low_52w": 405.0,
    "pct_off_high": -0.97,
    "volatility": 46.93,
-   "avg_volume": 1643552,
+   "avg_volume": 1645176,
    "sma50": 563.86,
    "sma200": 511.93
   },
@@ -1423,7 +1423,7 @@
    "low_52w": 19.89,
    "pct_off_high": -22.25,
    "volatility": 29.16,
-   "avg_volume": 47010583,
+   "avg_volume": 47011896,
    "sma50": 22.76,
    "sma200": 24.57
   },
@@ -1439,7 +1439,7 @@
    "low_52w": 122.78,
    "pct_off_high": -19.1,
    "volatility": 24.51,
-   "avg_volume": 7377177,
+   "avg_volume": 7380076,
    "sma50": 138.96,
    "sma200": 149.47
   },
@@ -1455,7 +1455,7 @@
    "low_52w": 435.27,
    "pct_off_high": -4.54,
    "volatility": 30.43,
-   "avg_volume": 1955358,
+   "avg_volume": 1968363,
    "sma50": 684.86,
    "sma200": 564.97
   },
@@ -1471,7 +1471,7 @@
    "low_52w": 143.75,
    "pct_off_high": -24.93,
    "volatility": 35.07,
-   "avg_volume": 5832237,
+   "avg_volume": 5834160,
    "sma50": 161.88,
    "sma200": 183.47
   },
@@ -1487,7 +1487,7 @@
    "low_52w": 297.38,
    "pct_off_high": -14.85,
    "volatility": 47.29,
-   "avg_volume": 36318770,
+   "avg_volume": 36367663,
    "sma50": 381.62,
    "sma200": 381.16
   },
@@ -1503,7 +1503,7 @@
    "low_52w": 183.86,
    "pct_off_high": -13.82,
    "volatility": 37.02,
-   "avg_volume": 4735391,
+   "avg_volume": 4735590,
    "sma50": 210.48,
    "sma200": 219.66
   },
@@ -1519,7 +1519,7 @@
    "low_52w": 173.44,
    "pct_off_high": -11.8,
    "volatility": 47.99,
-   "avg_volume": 9085059,
+   "avg_volume": 9090780,
    "sma50": 289.05,
    "sma200": 268.74
   },
@@ -1535,7 +1535,7 @@
    "low_52w": 63.29,
    "pct_off_high": -29.58,
    "volatility": 34.84,
-   "avg_volume": 19255541,
+   "avg_volume": 19256530,
    "sma50": 68.13,
    "sma200": 72.14
   },
@@ -1551,7 +1551,7 @@
    "low_52w": 255.97,
    "pct_off_high": -21.37,
    "volatility": 36.36,
-   "avg_volume": 6811783,
+   "avg_volume": 6834746,
    "sma50": 384.6,
    "sma200": 371.26
   },
@@ -1567,7 +1567,7 @@
    "low_52w": 219.98,
    "pct_off_high": -4.44,
    "volatility": 23.54,
-   "avg_volume": 3053240,
+   "avg_volume": 3055426,
    "sma50": 291.24,
    "sma200": 276.81
   },
@@ -1583,7 +1583,7 @@
    "low_52w": 91.56,
    "pct_off_high": -2.68,
    "volatility": 29.81,
-   "avg_volume": 5770749,
+   "avg_volume": 5770893,
    "sma50": 103.92,
    "sma200": 104.54
   },
@@ -1599,7 +1599,7 @@
    "low_52w": 293.89,
    "pct_off_high": -2.69,
    "volatility": 23.31,
-   "avg_volume": 7167964,
+   "avg_volume": 7169516,
    "sma50": 403.51,
    "sma200": 353.18
   },
@@ -1615,7 +1615,7 @@
    "low_52w": 38.68,
    "pct_off_high": -8.22,
    "volatility": 27.56,
-   "avg_volume": 23320113,
+   "avg_volume": 23328043,
    "sma50": 45.59,
    "sma200": 47.12
   },
@@ -1631,7 +1631,7 @@
    "low_52w": 72.78,
    "pct_off_high": -17.08,
    "volatility": 26.01,
-   "avg_volume": 11760190,
+   "avg_volume": 11761380,
    "sma50": 82.62,
    "sma200": 82.86
   },
@@ -1647,7 +1647,7 @@
    "low_52w": 102.15,
    "pct_off_high": -6.75,
    "volatility": 26.07,
-   "avg_volume": 24099125,
+   "avg_volume": 24110973,
    "sma50": 120.06,
    "sma200": 118.98
   },
@@ -1663,7 +1663,7 @@
    "low_52w": 114.61,
    "pct_off_high": -14.39,
    "volatility": 27.37,
-   "avg_volume": 14621325,
+   "avg_volume": 14685476,
    "sma50": 168.91,
    "sma200": 157.24
   }
