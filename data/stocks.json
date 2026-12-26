@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T02:43:54+00:00",
+ "generated_at": "2026-12-26T02:32:29+00:00",
  "source": "Yahoo Finance v8 chart API",
  "count": 104,
  "stocks": [
@@ -475,7 +475,7 @@
    "change_1m": 8.5,
    "change_3m": 29.06,
    "change_1y": 20.0,
-   "high_52w": 136.63,
+   "high_52w": 136.64,
    "low_52w": 92.19,
    "pct_off_high": -0.27,
    "volatility": 26.76,
@@ -1595,9 +1595,9 @@
    "change_1m": 5.42,
    "change_3m": 21.66,
    "change_1y": 26.03,
-   "high_52w": 447.45,
+   "high_52w": 447.54,
    "low_52w": 293.89,
-   "pct_off_high": -0.01,
+   "pct_off_high": -0.03,
    "volatility": 22.85,
    "avg_volume": 6466956,
    "sma50": 421.1,
